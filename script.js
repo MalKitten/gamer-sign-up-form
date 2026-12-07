@@ -50,16 +50,18 @@ function manageFrom() {
   const readyCount = document.querySelectorAll('.ready-count');
 
   const pwVisibility = {
-    password: {visible: false, fieldEl: passwordField, img: passwordToggleImg},
-    confirmPw: {visible: false, fieldEl: confirmPwField, img: confirmPwtoggleImg},
+    password: {visible: false, fieldEl: passwordField ,btn: passwordToggleBtn, img: passwordToggleImg},
+    confirmPw: {visible: false, fieldEl: confirmPwField, btn: confirmPwToggleBtn,  img: confirmPwtoggleImg},
     visibiltySwitch: (field, visible = !pwVisibility[field].visible) => {
       pwVisibility[field].visible = visible;
       if (visible) {
         pwVisibility[field].fieldEl.setAttribute('type', 'text');        
+        pwVisibility[field].btn.setAttribute('aria-label', 'Hide password');
         pwVisibility[field].img.setAttribute('src', 'assets/images/icon-eye-off.svg');
         pwVisibility[field].img.setAttribute('alt', 'hide password');
       } else {
         pwVisibility[field].fieldEl.setAttribute('type', 'password');          
+        pwVisibility[field].btn.setAttribute('aria-label', 'Show password');
         pwVisibility[field].img.setAttribute('src', 'assets/images/icon-eye.svg');
         pwVisibility[field].img.setAttribute('alt', 'show password');
       }
