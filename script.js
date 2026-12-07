@@ -40,6 +40,7 @@ function manageFrom() {
   const callsignField = document.querySelector('#callsign');
   const emailField = document.querySelector('#email');
   const passwordField = document.querySelector('#password');
+  const pwMeterGrid = document.querySelector('.meter-grid');
   const passwordToggleBtn = document.querySelector('#password-toggle-button');
   const confirmPwField = document.querySelector('#confirm-pw');
   const confirmPwToggleBtn = document.querySelector('#confirm-pw-toggle-button');
@@ -295,7 +296,17 @@ function manageFrom() {
       if (/[\d]/.test(val)) score++;
       if (/[^\w\d]/.test(val)) score++;
     }
-    document.querySelector('.meter-grid').setAttribute('data-score', valLen ? score || 1 : 0);
+    score = valLen ? score || 1 : 0;
+    document.querySelector('.meter-grid').setAttribute('data-score', score);
+    let level;
+    switch (score) {
+      case 1 : level = 'Weak';
+      case 2 : level = 'Fair';
+      case 3 : level = 'Good';
+      case 4 : level = 'Strong';
+      default: level = 'Empty';
+    }
+    pwMeterGrid.setAttribute('aria-label', level);
   }
 
   function pwCapsWarn(event, msgEl, name) {
