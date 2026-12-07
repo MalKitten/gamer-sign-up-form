@@ -151,7 +151,6 @@ h2 {
   font-size: .87rem;
   font-weight: var(--light-font-weight);
   color: var(--neutral-300);
-  outline: none;
 }
 
 .input-data {
@@ -583,12 +582,6 @@ footer {
 .draw-check {
   animation-duration: 0.6s;
   animation-delay: 1s;
-}
-
-@keyframes draw {
-  to {
-    stroke-dashoffset: 0;
-  }
 }
 
 @keyframes draw {
