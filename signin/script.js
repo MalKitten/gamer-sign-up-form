@@ -50,7 +50,7 @@ function changeFieldState(el, errEl, err, name, tick, box) {
 }
 
 const changeFieldStateCalls = {
-  email: () => changeFieldState(emailField, emailFieldErr, emailField.validity.valueMissing ? 'Enter your email' : 'Entr a valid email', 'email', emailTickMark),
+  email: () => changeFieldState(emailField, emailFieldErr, emailField.validity.valueMissing ? 'Enter your email' : 'Enter a valid email', 'email', emailTickMark),
   pw: () => changeFieldState(pwField, pwFieldErr, 'Enter your password', 'pw', pwTickMark, pwWrapper)
 }
 
