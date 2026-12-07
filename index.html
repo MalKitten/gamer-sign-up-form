@@ -66,14 +66,14 @@
           <input class="interactive box" type="text" id="callsign" name="callsign" placeholder="e.g. Vortex_07" required pattern="[A-Za-z0-9_\-]+" minlength="3" maxlength="20" aria-describedby="callsign-error" autoFocus>
           <img src="assets/images/icon-tick-16.svg" alt="" class="tick">
         </div>
-        <span class="validation-message callsign-error" id="callsign-error">3–20 characters: letters, numbers, _ or -</span>
+        <span class="validation-message callsign-error" id="callsign-error" role="alert">3–20 characters: letters, numbers, _ or -</span>
   
         <label for="email"><span class="txt-decoration" inert>&gt; </span>EMAIL</label>
         <div class="field-tick-box">
           <input class="interactive box" type="email" id="email" name="email" placeholder="you@example.com" aria-describedby="email-error" required autocomplete="email">
           <img src="assets/images/icon-tick-16.svg" alt="" class="tick">
         </div>
-        <span class="validation-message email-error" id="email-error"></span>
+        <span class="validation-message email-error" id="email-error" role="alert"></span>
   
         <label for="password"><span class="txt-decoration" inert>&gt; </span>PASSWORD</label>
         <div class="password-container password-box" id="password-container">
@@ -92,8 +92,8 @@
           <div class="segment"></div>
         </div>
         <div class="msg-wrapper">
-          <span class="validation-message password-error" id="password-error">At least 8 characters</span>
-          <span class="validation-message capslock-on-warning" id="password-caps-on">CapsLock is on</span>
+          <span class="validation-message password-error" id="password-error" role="alert">At least 8 characters</span>
+          <span class="validation-message capslock-on-warning" id="password-caps-on" aria-describedby="CapsLock is on" role="alert">CapsLock is on</span>
         </div>
         <label for="confirm-pw"><span class="txt-decoration" inert>&gt; </span>CONFIRM PASSWORD</label>
         <div class="password-container confirm-pw-box" id="confirm-pw-container">
@@ -106,14 +106,14 @@
           </button>
         </div>
         <div class="msg-wrapper">
-          <span class="validation-message confirm-pw-error" id="confirm-pw-error"></span>
-          <span class="validation-message capslock-on-warning" id="confirm-pw-caps-on">CapsLock is on</span>
+          <span class="validation-message confirm-pw-error" id="confirm-pw-error" role="alert"></span>
+          <span class="validation-message capslock-on-warning" id="confirm-pw-caps-on" aria-describedby="CapsLock is on" role="alert">CapsLock is on</span>
         </div>
         <label for="terms" class="terms-label box">
           <input class="interactive" type="checkbox" id="terms" name="terms" required>
           <span>I accept the <a href="#" class="interactive link">Terms</a> and <a href="#" class="interactive link no-wrap">Privacy Policy</a>.</span>
         </label>
-        <span class="validation-message terms-error" id="terms-error"></span>
+        <span class="validation-message terms-error" id="terms-error" role="alert"></span>
         <button type="submit" id="submit"><span>INITIALIZE</span> <span>ACCOUNT</span></button>
         <p class="form-link">Already an operator? <a href="signin/index.html" class="interactive link">Log in</a></p>
       </form>
