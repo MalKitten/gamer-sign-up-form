@@ -71,13 +71,14 @@ function manageFrom() {
 
   form.addEventListener('submit', event => {
     event.preventDefault();
-    [...allFields, passwordToggleBtn, confirmPwToggleBtn, submitBtn].forEach(f => {
-      f.setAttribute('disabled', true);
-    });
     pwVisibility.visibiltySwitch('password', false);
     pwVisibility.visibiltySwitch('confirmPw', false);
     submitBtn.innerHTML = 'Transmitting_';
     submitBtn.classList.add('submitted');
+    form.setAttribute('aria-busy', true);
+    [...allFields, passwordToggleBtn, confirmPwToggleBtn, submitBtn].forEach(f => {
+      f.setAttribute('disabled', true);
+    });
     setTimeout(() => successfulSubmition(), 2000);
   });
 
