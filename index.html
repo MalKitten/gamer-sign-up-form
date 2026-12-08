@@ -78,7 +78,7 @@
         <label for="password"><span class="txt-decoration" inert>&gt; </span>PASSWORD</label>
         <div class="password-container password-box" id="password-container">
           <div class="field-tick-box">
-            <input class="password" type="password" id="password" name="password" required minlength="8">
+            <input class="password" type="password" id="password" name="password" aria-describedby="password-error password-caps-on" required minlength="8">
             <img src="assets/images/icon-tick-16.svg" alt="" class="tick">
           </div>
           <button type="button" class="toggle-btn interactive" id="password-toggle-button" aria-label="Show password">
@@ -93,12 +93,12 @@
         </div>
         <div class="msg-wrapper">
           <span class="validation-message password-error" id="password-error" role="alert">At least 8 characters</span>
-          <span class="validation-message capslock-on-warning" id="password-caps-on" aria-describedby="CapsLock is on" role="alert">CapsLock is on</span>
+          <span class="validation-message capslock-on-warning" id="password-caps-on" role="alert">CapsLock is on</span>
         </div>
         <label for="confirm-pw"><span class="txt-decoration" inert>&gt; </span>CONFIRM PASSWORD</label>
         <div class="password-container confirm-pw-box" id="confirm-pw-container">
           <div class="field-tick-box">
-            <input class="password" type="password" id="confirm-pw" name="confirm-pw" required>
+            <input class="password" type="password" id="confirm-pw" name="confirm-pw" aria-describedby="confirm-pw-error confirm-pw-caps-on" required>
             <img src="assets/images/icon-tick-16.svg" alt="" class="tick">
           </div>
           <button type="button" class="toggle-btn interactive" id="confirm-pw-toggle-button" aria-label="Show password">
@@ -107,10 +107,10 @@
         </div>
         <div class="msg-wrapper">
           <span class="validation-message confirm-pw-error" id="confirm-pw-error" role="alert"></span>
-          <span class="validation-message capslock-on-warning" id="confirm-pw-caps-on" aria-describedby="CapsLock is on" role="alert">CapsLock is on</span>
+          <span class="validation-message capslock-on-warning" id="confirm-pw-caps-on" role="alert">CapsLock is on</span>
         </div>
         <label for="terms" class="terms-label box">
-          <input class="interactive" type="checkbox" id="terms" name="terms" required>
+          <input class="interactive" type="checkbox" id="terms" name="terms" aria-describedby="terms-error" required>
           <span>I accept the <a href="#" class="interactive link">Terms</a> and <a href="#" class="interactive link no-wrap">Privacy Policy</a>.</span>
         </label>
         <span class="validation-message terms-error" id="terms-error" role="alert"></span>
