@@ -18,7 +18,7 @@
     <form action="#" method="post" class="form-block">
       <label for="email"><span class="txt-decoration" inert>&gt; </span>EMAIL</label>
       <div class="field-tick-box">
-        <input type="email" name="email" id="email" class="interactive" required autocomplete="email" autofocus>
+        <input type="email" name="email" id="email" class="interactive" aria-describedby="email-err" required autocomplete="email" autofocus>
         <img src="../assets/images/icon-tick-16.svg" alt="" class="tick email-tick">
       </div>
       <p class="field-err email-err validation-message">
@@ -27,7 +27,7 @@
       <label for="pw"><span class="txt-decoration" inert>&gt; </span>PASSWORD</label>
       <div class="pw-field-box password-box interactive password-container">
         <div class="field-tick-box">
-          <input type="password" name="pw" class="password" id="pw" required>
+          <input type="password" name="pw" class="password" id="pw" aria-describedby="pw-err" required>
           <img src="../assets/images/icon-tick-16.svg" alt="" class="tick pw-tick">
         </div>
         <button type="button" class="toggle-btn interactive">
