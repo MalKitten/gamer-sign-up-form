@@ -64,14 +64,14 @@
         <label for="callsign"><span class="txt-decoration" inert>&gt; </span>CALLSIGN</label>
         <div class="field-tick-box">
           <input class="interactive box" type="text" id="callsign" name="callsign" placeholder="e.g. Vortex_07" required pattern="[A-Za-z0-9_\-]+" minlength="3" maxlength="20" aria-describedby="callsign-error" autoFocus>
-          <img src="assets/images/icon-tick-16.svg" alt="" class="tick">
+          <img src="assets/images/icon-tick-16.svg" alt="" class="tick callsign">
         </div>
         <span class="validation-message callsign-error" id="callsign-error" role="alert">3–20 characters: letters, numbers, _ or -</span>
   
         <label for="email"><span class="txt-decoration" inert>&gt; </span>EMAIL</label>
         <div class="field-tick-box">
           <input class="interactive box" type="email" id="email" name="email" placeholder="you@example.com" aria-describedby="email-error" required autocomplete="email">
-          <img src="assets/images/icon-tick-16.svg" alt="" class="tick">
+          <img src="assets/images/icon-tick-16.svg" alt="" class="tick email">
         </div>
         <span class="validation-message email-error" id="email-error" role="alert"></span>
   
@@ -79,7 +79,7 @@
         <div class="password-container password-box" id="password-container">
           <div class="field-tick-box">
             <input class="password" type="password" id="password" name="password" aria-describedby="password-error password-caps-on" required minlength="8">
-            <img src="assets/images/icon-tick-16.svg" alt="" class="tick">
+            <img src="assets/images/icon-tick-16.svg" alt="" class="tick password">
           </div>
           <button type="button" class="toggle-btn interactive" id="password-toggle-button" aria-label="Show password">
             <img src="assets/images/icon-eye.svg" alt="show password" id="password-toggle-img">
@@ -99,7 +99,7 @@
         <div class="password-container confirm-pw-box" id="confirm-pw-container">
           <div class="field-tick-box">
             <input class="password" type="password" id="confirm-pw" name="confirm-pw" aria-describedby="confirm-pw-error confirm-pw-caps-on" required>
-            <img src="assets/images/icon-tick-16.svg" alt="" class="tick">
+            <img src="assets/images/icon-tick-16.svg" alt="" class="tick confirm-pw">
           </div>
           <button type="button" class="toggle-btn interactive" id="confirm-pw-toggle-button" aria-label="Show password">
             <img src="assets/images/icon-eye.svg" alt="show password" id="confirm-pw-toggle-img">
