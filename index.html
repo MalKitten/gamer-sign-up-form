@@ -66,14 +66,14 @@
           <input class="interactive box" type="text" id="callsign" name="callsign" placeholder="e.g. Vortex_07" required pattern="[A-Za-z0-9_\-]+" minlength="3" maxlength="20" aria-describedby="callsign-error" autoFocus>
           <img src="assets/images/icon-tick-16.svg" alt="" class="tick callsign">
         </div>
-        <span class="validation-message callsign-error" id="callsign-error" role="alert">3–20 characters: letters, numbers, _ or -</span>
+        <span class="validation-message callsign-error" id="callsign-error" aria-live="polite">3–20 characters: letters, numbers, _ or -</span>
   
         <label for="email"><span class="txt-decoration" inert>&gt; </span>EMAIL</label>
         <div class="field-tick-box">
           <input class="interactive box" type="email" id="email" name="email" placeholder="you@example.com" aria-describedby="email-error" required autocomplete="email">
           <img src="assets/images/icon-tick-16.svg" alt="" class="tick email">
         </div>
-        <span class="validation-message email-error" id="email-error" role="alert"></span>
+        <span class="validation-message email-error" id="email-error" aria-live="polite"></span>
   
         <label for="password"><span class="txt-decoration" inert>&gt; </span>PASSWORD</label>
         <div class="password-container password-box" id="password-container">
@@ -92,8 +92,8 @@
           <div class="segment"></div>
         </div>
         <div class="msg-wrapper">
-          <span class="validation-message password-error" id="password-error" role="alert">At least 8 characters</span>
-          <span class="validation-message capslock-on-warning" id="password-caps-on" role="alert">CapsLock is on</span>
+          <span class="validation-message password-error" id="password-error" aria-live="polite">At least 8 characters</span>
+          <span class="validation-message capslock-on-warning" id="password-caps-on" aria-live="polite">CapsLock is on</span>
         </div>
         <label for="confirm-pw"><span class="txt-decoration" inert>&gt; </span>CONFIRM PASSWORD</label>
         <div class="password-container confirm-pw-box" id="confirm-pw-container">
@@ -106,14 +106,14 @@
           </button>
         </div>
         <div class="msg-wrapper">
-          <span class="validation-message confirm-pw-error" id="confirm-pw-error" role="alert"></span>
-          <span class="validation-message capslock-on-warning" id="confirm-pw-caps-on" role="alert">CapsLock is on</span>
+          <span class="validation-message confirm-pw-error" id="confirm-pw-error" aria-live="polite"></span>
+          <span class="validation-message capslock-on-warning" id="confirm-pw-caps-on" aria-live="polite">CapsLock is on</span>
         </div>
         <label for="terms" class="terms-label box">
           <input class="interactive" type="checkbox" id="terms" name="terms" aria-describedby="terms-error" required>
           <span>I accept the <a href="#" class="interactive link">Terms</a> and <a href="#" class="interactive link no-wrap">Privacy Policy</a>.</span>
         </label>
-        <span class="validation-message terms-error" id="terms-error" role="alert"></span>
+        <span class="validation-message terms-error" id="terms-error" aria-live="polite"></span>
         <button type="submit" id="submit"><span>INITIALIZE</span> <span>ACCOUNT</span></button>
         <p class="form-link">Already an operator? <a href="signin/index.html" class="interactive link">Log in</a></p>
       </form>
@@ -141,9 +141,9 @@
             </filter>
           </defs>
         </svg>
-        <h2 tabindex="0"><span class="txt-decoration" inert>// </span>HANDSHAKE COMPLETE</h2>
+        <h2 tabindex="0" class="interactive"><span class="txt-decoration" inert>// </span>HANDSHAKE COMPLETE</h2>
         <p>Operator <span class="operator-id-success-card txt-decoration"></span> provisioned. Your account is ready.</p>
-        <button type="button" id="sign-in-btn">CONTINUE TO LOG IN</button>
+        <button type="button" id="sign-in-btn" class="interactive">CONTINUE TO LOG IN</button>
       </div>
     </div>
   </main>
