@@ -3,10 +3,10 @@ function showErrors(valid, el, msgEl, errMsg, stat, statMsg, tick) {
   stat.innerHTML = statMsg;
   if (valid && statMsg !== 'INVALID') {
     stat.classList.add('highlight');
-    tick.setAttribute('src', 'assets/images/icon-tick-20.svg');
+    if (tick) tick.setAttribute('src', 'assets/images/icon-tick-20.svg');
   } else {
     stat.classList.remove('highlight');
-    tick.setAttribute('src', 'assets/images/icon-tick-16.svg');
+    if (tick) tick.setAttribute('src', 'assets/images/icon-tick-16.svg');
   }
   if (valid) {
     el.classList.remove('error');
@@ -163,14 +163,16 @@ function manageFrom() {
       currentEl: callsignField,
       validationMsg: document.querySelector('#callsign-error'),
       statDetail: stats.callsign,
-      checkedBefore: false
+      checkedBefore: false,
+      tick: document.querySelector('.tick.callsign')
     },
     email: {
       name: 'email',
       currentEl: emailField,
       validationMsg: document.querySelector('#email-error'),
       statDetail: stats.email,
-      checkedBefore: false
+      checkedBefore: false,
+      tick: document.querySelector('.tick.email')
     },
     password: {
       name: 'password',
@@ -179,7 +181,8 @@ function manageFrom() {
       validationMsg: document.querySelector('#password-error'),
       capsLockWarning: document.querySelector('#password-caps-on'),
       statDetail: stats.password,
-      checkedBefore: false
+      checkedBefore: false,
+      tick: document.querySelector('.tick.password')
     },
     confirmPw: {
       name: 'confirmPw',
@@ -188,7 +191,8 @@ function manageFrom() {
       validationMsg: document.querySelector('#confirm-pw-error'),
       capsLockWarning: document.querySelector('#confirm-pw-caps-on'),
       statDetail: stats.confirmPw,
-      checkedBefore: false
+      checkedBefore: false,
+      tick: document.querySelector('.tick.confirm-pw')
     },
     terms: {
       name: 'terms',
@@ -199,13 +203,13 @@ function manageFrom() {
     },
   };
   
-  for (const {name, currentEl, box, validationMsg, capsLockWarning, statDetail} of Object.values(allFieldsRelatedProperties)) {
+  for (const {name, currentEl, box, validationMsg, capsLockWarning, statDetail, tick} of Object.values(allFieldsRelatedProperties)) {
 
     const element = box || currentEl;
 
     fieldManager(element, currentEl, validationMsg, errorMessages[name], statDetail);
 
-    function fieldManager (el, f, msgEl, errors, stat) {
+    function fieldManager (el, f, msgEl, errors, stat, tick) {
       f.addEventListener('invalid', event => {
         let error, statMsg;
         if (f.validity.valueMissing) {
@@ -277,7 +281,7 @@ function manageFrom() {
           pwCapsWarn(e, capsLockWarning, name);
         }
 
-        if (allFieldsRelatedProperties[name].checkedBefore && f.reportValidity()) showErrors(true, el, msgEl, errors.default, stat, 'OK', f.nextElementSibling);
+        if (allFieldsRelatedProperties[name].checkedBefore && f.reportValidity()) showErrors(true, el, msgEl, errors.default, stat, 'OK', tick);
       })
     }
   };
